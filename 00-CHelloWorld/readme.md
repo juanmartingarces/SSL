@@ -1,0 +1,3 @@
+- Compilador seleccionado: Clang
+- Versión del compilador: 21.1.8
+- Versión de C: C23
